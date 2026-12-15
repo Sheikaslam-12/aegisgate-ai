@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Local SQLite Data
+.env
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+
+# Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
