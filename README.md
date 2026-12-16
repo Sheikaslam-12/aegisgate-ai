@@ -4,8 +4,8 @@
 
 AegisGate AI is a production-clean, single-deploy Shadow-AI Firewall that intercepts employee LLM prompts in real time, redacts secrets and regulated PII before data ever leaves the enterprise boundary, enforces swappable regulatory rulebooks (`DPDP_2025`, `GDPR`, `Corporate_Strict`), routes medium-high risk requests through a human-in-the-loop Compliance Admin Step-Up Queue, and records every decision in a **tamper-evident SHA-256 hash-chained Compliance Ledger**.
 
-- **Live Demo:** `<LIVE_RENDER_URL_PLACEHOLDER>`
-- **Demo Video:** `<DEMO_VIDEO_URL_PLACEHOLDER>`
+- **Live Demo:** https://aegisgate-ai.onrender.com
+- **Demo Video:** https://drive.google.com/file/d/1WJINgdgBvbd4xvCofCfbR57nCJd9w53y/view?usp=sharing
 - **API Swagger Docs (when running):** `http://127.0.0.1:8000/docs`
 
 ---
